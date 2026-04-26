@@ -1,9 +1,13 @@
-_Note: This repository is no longer maintained._
+### Skribbler.io
 
---- 
+## this project has been made under guidance of Mr, Dheeraj Sahni ( Asst. prof., UIET) as a mini porject to be submitted in 6th semester.
 
-I have worked on a better and scalable replacement for this repo. You can find the details below.
+## Frontend:
+-> React
+-> javascript
+-> canvas API
 
-🎨 **Doodle**
-- Client - https://github.com/Experimentf/doodle-client
-- Server - https://github.com/Experimentf/doodle-server
+## Backend:
+-> node.js
+
+

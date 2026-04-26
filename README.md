@@ -1,6 +1,6 @@
-### Skribbler.io
+## Skribbler.io
 
-## this project has been made under guidance of Mr, Dheeraj Sahni ( Asst. prof., UIET) as a mini porject to be submitted in 6th semester.
+#### This project has been made under guidance of Mr, Dheeraj Sahni ( Asst. prof., UIET) as a mini porject to be submitted in 6th semester.
 
 ## Frontend:
 -> React
